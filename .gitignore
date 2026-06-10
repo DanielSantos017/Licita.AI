@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+.next/
+out/
+build/
+.env*.local
+
+# .NET
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Storage (onde os PDFs são salvos)
+Storage/
+
+# OS Files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+@PdfProcessingSystem.Api_HostAddress = http://localhost:5186
+
+GET {{PdfProcessingSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
